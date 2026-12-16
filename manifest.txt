@@ -1,0 +1,5 @@
+version=1.0.3
+board=ESP32-S3
+firmware=firmware.bin
+sha256=2de1be57d2b880f3ccb071c26573a4152c58a5da0f2b8c6e57b09125690701a5
+signature=MEUCIB0x8Vaw3Z8ntKfOaoOaybQ5ffSgHYHvtU1zkCQgZKypAiEArNEQ4Ggfjshaqrm+AW+/p8rRpCzupoG+ALv6lgq/tiE=
