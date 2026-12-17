@@ -1,6 +1,6 @@
-version=1.0.5
+version=1.0.6
 board=ESP32-S3
 firmware=firmware.bin
-target=ALL
-sha256=8523b62e42c21940a0e136d55a3918fb810db44bcd203fc15118f268a294fdd8
-signature=MEQCICp1CIbtlkdJCNZGkSmjpMt80QaRCIGeA6k7tNVPTtsAAiBoQkR1hGJWFzf/xCnkACHLkDGBO0mZ729gzp/dN4Hyfg==
+target=VC-540F558FEE68
+sha256=ea2cc1853c61362773537d8fcc8c78f7491eb0d00d8aab3ec782394fbf560636
+signature=MEQCIDrO71DzsyqAdf/hj1lGJU/GmfdM/gBOBJvnqbPzRYgsAiBXawoAT4/s+ehaPc2D0jYug6Edjp9JKW23DZiN206xQw==
